@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Praktikum Modul 5 - Bootstrap 5</title>
+
+  <!-- ===== 5.1 Get Started: CSS Bootstrap via CDN ===== -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <style>
+    body { padding-top: 70px; }
+    section { padding: 2rem 0; border-bottom: 1px solid #dee2e6; }
+  </style>
+</head>
+<body data-bs-spy="scroll" data-bs-target="#navUtama" data-bs-offset="80" tabindex="0">
+
+
+<!-- ===== 5.1 & 5.2 Container + Grid ===== -->
+<section id="s51">
+  <!-- 5.1 Container -->
+  <div class="container">
+    <h2>5.1 Container</h2>
+    <h5>Wadah dengan Lebar Responsif Terpaku (.container)</h5>
+  </div>
+  <div class="container-fluid bg-light py-2 my-3">
+    <h5>Wadah Lebar Penuh 100% Viewport (.container-fluid)</h5>
+  </div>
+
+  <!-- 5.2 Grid Basic -->
+  <div class="container">
+    <h2>5.2 Grid Basic</h2>
+    <div class="row mb-3">
+      <div class="col-md-8 bg-primary text-white p-3">Kolom Utama (8/12)</div>
+      <div class="col-md-4 bg-secondary text-white p-3">Sidebar (4/12)</div>
+    </div>
+    <div class="row">
+      <div class="col-sm-6 col-lg-3 bg-success text-white p-3">col-sm-6 col-lg-3</div>
+      <div class="col-sm-6 col-lg-3 bg-danger text-white p-3">col-sm-6 col-lg-3</div>
+      <div class="col-sm-6 col-lg-3 bg-warning p-3">col-sm-6 col-lg-3</div>
+      <div class="col-sm-6 col-lg-3 bg-info p-3">col-sm-6 col-lg-3</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5.3 Typography, Colors, Tables & 5.4 Images, Jumbotron, Alerts ===== -->
+<section id="s53">
+  <div class="container">
+    <h2>5.3 Typography, Colors, &amp; Tables</h2>
+    <p class="lead text-primary fw-bold">Teks Utama Tipe Lead Warna Utama</p>
+    <span class="text-danger bg-warning p-2">Teks Merah Latar Kuning</span>
+
+    <table class="table table-striped table-hover table-bordered mt-3">
+      <thead class="table-dark">
+        <tr><th>No</th><th>Nama</th><th>NPM</th></tr>
+      </thead>
+      <tbody>
+        <tr><td>1</td><td>Asep</td><td>2310631001</td></tr>
+        <tr><td>2</td><td>Cecep</td><td>2310631002</td></tr>
+      </tbody>
+    </table>
+
+    <h2 class="mt-4">5.4 Images, Jumbotron (Hero), &amp; Alerts</h2>
+    <!-- Hero pengganti Jumbotron -->
+    <div class="p-5 mb-3 bg-body-tertiary rounded-3">
+      <h1 class="display-5 fw-bold">Hero Section</h1>
+      <p class="fs-5">Komponen Hero menggantikan Jumbotron di Bootstrap 5.</p>
+    </div>
+    <img src="https://i.pinimg.com/736x/ce/25/f6/ce25f6bb774e1e27ab998f0898590703.jpg" class="img-fluid rounded mb-3" alt="Banner">
+
+    <div class="alert alert-warning alert-dismissible fade show" role="alert">
+      <strong>Peringatan!</strong> Data belum disimpan.
+      <button type="button" class="btn-close" data-bs-dismiss="alert"></button>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5.5 Buttons, Button Groups, Badges, Progress & 5.6 Spinners, Pagination, List Groups ===== -->
+<section id="s55">
+  <div class="container">
+    <h2>5.5 Buttons, Button Groups, Badges, &amp; Progress Bars</h2>
+    <button class="btn btn-primary btn-lg">Tombol Utama</button>
+    <button class="btn btn-outline-danger">Tombol Garis Tepi</button>
+    <span class="badge bg-success">Baru</span>
+    <div class="btn-group d-block my-3" role="group">
+      <button class="btn btn-secondary">Kiri</button>
+      <button class="btn btn-secondary">Tengah</button>
+      <button class="btn btn-secondary">Kanan</button>
+    </div>
+    <div class="progress">
+      <div class="progress-bar bg-info" style="width: 75%">75%</div>
+    </div>
+
+    <h2 class="mt-4">5.6 Spinners, Pagination, &amp; List Groups</h2>
+    <div class="spinner-border text-primary" role="status"></div>
+    <nav class="my-3">
+      <ul class="pagination">
+        <li class="page-item"><a class="page-link" href="#">Prev</a></li>
+        <li class="page-item active"><a class="page-link" href="#">1</a></li>
+        <li class="page-item"><a class="page-link" href="#">2</a></li>
+        <li class="page-item"><a class="page-link" href="#">Next</a></li>
+      </ul>
+    </nav>
+    <ul class="list-group">
+      <li class="list-group-item active">Item Aktif</li>
+      <li class="list-group-item">Item Biasa</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ===== 5.7 Cards, Dropdowns, Collapse, Navs & 5.8 Carousel, Modal, Tooltip, Popover, Toast ===== -->
+<section id="s57">
+  <div class="container">
+    <h2>5.7 Cards, Dropdowns, Collapse</h2>
+    <div class="card mb-3" style="width: 18rem;">
+      <img src="https://i.pinimg.com/736x/ee/5b/6f/ee5b6f3c327b2bebd92969ad5d73ddfa.jpg" class="card-img-top" alt="Gambar kartu">
+      <div class="card-body">
+        <h5 class="card-title">Judul Kartu</h5>
+        <p class="card-text">Deskripsi singkat kartu.</p>
+        <a href="#" class="btn btn-primary">Aksi</a>
+      </div>
+    </div>
+
+    <!-- Collapse -->
+    <button class="btn btn-secondary" data-bs-toggle="collapse" data-bs-target="#isiCollapse">Tampilkan / Sembunyikan</button>
+    <div class="collapse mt-2" id="isiCollapse">
+      <div class="card card-body">Konten yang bisa dilipat.</div>
+    </div>
+
+    <h2 class="mt-4">5.8 Carousel, Modal, Tooltip, Popover, &amp; Toast</h2>
+    <!-- Carousel -->
+    <div id="carouselDemo" class="carousel slide mb-3" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active"><img src="https://i.pinimg.com/736x/27/60/66/276066980512844d09cc5372fa5a2f21.jpg" class="d-block w-100" alt="Slide 1"></div>
+        <div class="carousel-item"><img src="https://i.pinimg.com/1200x/ea/3f/80/ea3f80d546f44bd49649380515e85622.jpg" class="d-block w-100" alt="Slide 2"></div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselDemo" data-bs-slide="prev"><span class="carousel-control-prev-icon"></span></button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselDemo" data-bs-slide="next"><span class="carousel-control-next-icon"></span></button>
+    </div>
+
+    <!-- Tombol Pemicu Modal -->
+    <button type="button" class="btn btn-primary" data-bs-toggle="modal" data-bs-target="#myModal">Buka Modal</button>
+    <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" title="Ini tooltip">Tooltip</button>
+    <button type="button" class="btn btn-info" data-bs-toggle="popover" data-bs-title="Popover" data-bs-content="Isi popover">Popover</button>
+    <button type="button" class="btn btn-warning" id="btnToast">Toast</button>
+  </div>
+</section>
+
+<!-- ===== 5.9 Scrollspy, Offcanvas, Utilities, Dark Mode, Flex ===== -->
+<section id="s59">
+  <div class="container">
+    <h2>5.9 Scrollspy, Offcanvas, Utilities, Dark Mode, &amp; Flex</h2>
+    <button class="btn btn-dark" data-bs-toggle="offcanvas" data-bs-target="#myOffcanvas">Buka Offcanvas</button>
+    <button class="btn btn-outline-dark" id="btnTema">Ganti Dark Mode</button>
+
+    <!-- Utility Spacing + Flex: margin-top 3, padding-bottom 4 -->
+    <div class="mt-3 pb-4 d-flex justify-content-between bg-body-secondary px-3">
+      <span>Kiri</span><span>Tengah</span><span>Kanan</span>
+    </div>
+  </div>
+</section>
+
+<!-- ===== 5.10 Forms & Select, 5.11 Checks/Radios/Range/Input Groups, 5.12 Floating Labels & Validasi ===== -->
+<section id="s510" class="border-0">
+  <div class="container">
+    <h2>5.10 Forms &amp; Select Menus</h2>
+    <form id="formDemo" novalidate>
+      <div class="mb-3">
+        <label for="email" class="form-label">Alamat Email</label>
+        <input type="email" class="form-control" id="email" placeholder="name@example.com" required>
+        <div class="invalid-feedback">Email wajib diisi dengan format benar!</div>
+      </div>
+      <select class="form-select mb-3" required>
+        <option value="">Pilih Program Studi</option>
+        <option value="1">Informatika</option>
+        <option value="2">Sistem Informasi</option>
+      </select>
+
+      <h2 class="mt-4">5.11 Checks, Radios, Range, &amp; Input Groups</h2>
+      <div class="form-check form-switch mb-2">
+        <input class="form-check-input" type="checkbox" id="switchCheck">
+        <label class="form-check-label" for="switchCheck">Aktifkan Notifikasi</label>
+      </div>
+      <div class="form-check">
+        <input class="form-check-input" type="radio" name="jk" id="r1" checked>
+        <label class="form-check-label" for="r1">Laki-laki</label>
+      </div>
+      <div class="form-check mb-3">
+        <input class="form-check-input" type="radio" name="jk" id="r2">
+        <label class="form-check-label" for="r2">Perempuan</label>
+      </div>
+      <input type="range" class="form-range mb-3" min="0" max="10">
+      <div class="input-group mb-3">
+        <span class="input-group-text">@</span>
+        <input type="text" class="form-control" placeholder="Username">
+      </div>
+
+      <h2 class="mt-4">5.12 Floating Labels &amp; Form Validation</h2>
+      <div class="form-floating mb-3">
+        <input type="text" class="form-control" id="nama" placeholder="Nama" required>
+        <label for="nama">Nama Lengkap</label>
+        <div class="invalid-feedback">Kolom ini wajib diisi!</div>
+      </div>
+      <button type="submit" class="btn btn-primary">Kirim</button>
+    </form>
+  </div>
+</section>
+
+<!-- ===== Komponen tersembunyi: Modal, Offcanvas, Toast ===== -->
+<div class="modal fade" id="myModal" tabindex="-1">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+        <h5 class="modal-title">Judul Modal</h5>
+        <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+      </div>
+      <div class="modal-body">Isi dialog pop-up.</div>
+      <div class="modal-footer">
+        <button class="btn btn-secondary" data-bs-dismiss="modal">Tutup</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="offcanvas offcanvas-start" id="myOffcanvas" tabindex="-1">
+  <div class="offcanvas-header">
+    <h5>Sidebar</h5>
+    <button type="button" class="btn-close" data-bs-dismiss="offcanvas"></button>
+  </div>
+  <div class="offcanvas-body">Isi sidebar.</div>
+</div>
+
+<div class="toast-container position-fixed bottom-0 end-0 p-3">
+  <div id="toastDemo" class="toast">
+    <div class="toast-header">
+      <strong class="me-auto">Notifikasi</strong>
+      <button type="button" class="btn-close" data-bs-dismiss="toast"></button>
+    </div>
+    <div class="toast-body">Toast berhasil tampil.</div>
+  </div>
+</div>
+
+<!-- ===== 5.1 Get Started: JS Bootstrap (di akhir body) ===== -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  // Aktifkan Tooltip & Popover (wajib manual)
+  document.querySelectorAll('[data-bs-toggle="tooltip"]').forEach(el => new bootstrap.Tooltip(el));
+  document.querySelectorAll('[data-bs-toggle="popover"]').forEach(el => new bootstrap.Popover(el));
+
+  // Toast
+  document.getElementById('btnToast').onclick = () =>
+    bootstrap.Toast.getOrCreateInstance(document.getElementById('toastDemo')).show();
+
+  // Dark Mode (5.9): data-bs-theme pada <html>
+  document.getElementById('btnTema').onclick = () => {
+    const h = document.documentElement;
+    h.setAttribute('data-bs-theme', h.getAttribute('data-bs-theme') === 'dark' ? 'light' : 'dark');
+  };
+
+  // Validasi form (5.12): kelas was-validated
+  document.getElementById('formDemo').addEventListener('submit', function (e) {
+    e.preventDefault();
+    this.classList.add('was-validated');
+  });
+</script>
+</body>
+</html>
